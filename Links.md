@@ -1,6 +1,6 @@
 Currently, the Wiki is just a collection of links. 
 
-## Links
+### General
 
 [BBC micro:bit](https://www.microbit.co.uk/) - Original website
 

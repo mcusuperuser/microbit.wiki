@@ -56,6 +56,12 @@ Currently, the Wiki is just a collection of links.
 
 [Pimoroni](https://shop.pimoroni.com/collections/micro-bit) - UK based online shop with worldwide shipments
 
+[DigiKey's SchemeIt](http://www.digikey.com/schemeit) - Design and share schematics
+
+[CamJam Edu Kit](http://camjam.me/?page_id=236v) - Affordable electronic projects (for RasPi)
+
+[Mouser's MultiSIM Blue](http://www.mouser.com/multisimblue/) - All-in-one tool, including schematic capture, simulation, PCB layout & BOM
+
 ### Other Interesting Stuff
 
 [Markdown to PDF](http://www.markdowntopdf.com/) - Online service that converts md files to PDF
